@@ -2,6 +2,7 @@ services:
   postgres:
     image: postgres:alpine3.25
     ports:
+      # NOTE: using 5433 for host port because I have already have running postgres in my system please change it to 5432 for your own use
       - "5433:5432"
     volumes:
       - postgres_data:/var/lib/postgresql
