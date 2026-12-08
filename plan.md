@@ -143,6 +143,8 @@ Posting opportunity: show a request trace crossing the API, Redis, worker, and d
 - [x] Switch frontend from Next.js to Angular.
 - [x] Set up Angular client with Bun and verify a production build.
 - [x] Set up FastAPI backend with uv and verify the application imports with its health route.
+- [x] Commit the Angular and FastAPI foundation.
+- [x] Add PostgreSQL and Redis services with Docker Compose and persistent PostgreSQL storage.
 - [ ] Complete Slice 0.
 
 ## Mentorship mode
