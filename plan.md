@@ -18,8 +18,8 @@ The project is intentionally designed as a professional portfolio project rather
 
 ## Target architecture
 
-- Web app: Next.js, TypeScript, Tailwind, TanStack Query
-- API: Python, FastAPI, Pydantic, SQLAlchemy, Alembic
+- Web app: Angular, TypeScript, standalone components, Signals, RxJS, Tailwind
+- API: Python, FastAPI, Pydantic, SQLAlchemy, Alembic, uv
 - Worker: Python async worker consuming Redis Streams
 - Database: PostgreSQL with pgvector
 - Cache and event transport: Redis
@@ -48,14 +48,14 @@ The project is intentionally designed as a professional portfolio project rather
 
 - [ ] Create repository structure and development conventions.
 - [ ] Define local services in Docker Compose.
-- [ ] Add health checks and a minimal Next.js shell.
+- [ ] Add health checks and a minimal Angular shell.
 - [ ] Establish environment configuration and database migration workflow.
 
 ### Slice 1 — First useful product: submit and view an incident
 
 - [ ] Create incident data model and migration.
 - [ ] Build API endpoint to create an incident.
-- [ ] Build dashboard page that lists and opens an incident.
+- [ ] Build Angular dashboard page that lists and opens an incident.
 - [ ] Add validation, error states, and one end-to-end test.
 
 Posting opportunity: announce the first working vertical slice and explain why the project starts with a complete user flow instead of disconnected infrastructure.
@@ -139,12 +139,20 @@ Posting opportunity: show a request trace crossing the API, Redis, worker, and d
 - [x] Read project brief and identify career goals.
 - [x] Select SignalDesk as the project.
 - [x] Create this implementation plan.
+- [x] Complete repository initialization task.
+- [x] Switch frontend from Next.js to Angular.
+- [x] Set up Angular client with Bun and verify a production build.
+- [x] Set up FastAPI backend with uv and verify the application imports with its health route.
 - [ ] Complete Slice 0.
+
+## Mentorship mode
+
+Every task is taught before it is assigned. The mentor explains the required concepts, architecture, terminology, and decision constraints without supplying the implementation or copy-paste solution. The learner then implements the task, reports results or errors, and receives review plus the next lesson.
 
 ## Current task
 
-Task 1: Initialize the repository structure and write down the local development prerequisites.
+Task 2: Create the Slice 0 application foundation.
 
-Do not implement application features yet. First verify that Node.js, npm, Python, Docker, Docker Compose, and Git are available, and record their versions in your terminal notes. Then create a Git repository in this folder and make the initial commit containing only this plan.
+Create the initial project structure for the web app and API, but do not implement incident features yet. Set up a minimal Angular frontend using standalone components and a minimal Python/FastAPI backend with health endpoints. Add Docker Compose services for PostgreSQL, Redis, and the API dependencies. Keep the services startable locally and use environment variables for configuration.
 
-Completion condition: the folder is a Git repository, `plan.md` is committed, and the working tree is clean.
+Completion condition: the frontend, API, PostgreSQL, and Redis can start locally; the frontend loads; the API health endpoint responds; and the changes are committed in one focused Git commit.

@@ -1,0 +1,13 @@
+server/.venv/
+server/**/__pycache__/
+*.py[cod]
+
+# Angular generated files
+client/node_modules/
+client/dist/
+client/.angular/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
